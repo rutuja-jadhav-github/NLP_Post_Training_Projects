@@ -14,7 +14,7 @@ This project fine-tunes **Qwen3-0.6B** on **FinQA**, a dataset of questions abou
    - on pairs from **half B**, questions it has never seen.
 3. **Evaluation:** all models are compared on the validation and test sets (program, execution and answer accuracy, with McNemar's test), plus how far each DPO model drifts from the SFT model (KL divergence).
 
-**Full report (PDF):** [link to be added]()
+**Full report (PDF):** [[https://rutuja-jadhav-github.github.io/NLP_Post_Training_Projects/Qwen_DPO_FinQA/rdj2033_Rutuja_NLP_Final_Fall2026.pdf]
 
 ## Repository structure
 
