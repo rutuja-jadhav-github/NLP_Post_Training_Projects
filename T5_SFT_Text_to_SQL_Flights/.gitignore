@@ -1,0 +1,13 @@
+# data and database are not redistributed (see README, "Data")
+data/
+
+# generated during training/evaluation
+checkpoints/
+records/
+results/*_ablation_*
+/*.log
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
