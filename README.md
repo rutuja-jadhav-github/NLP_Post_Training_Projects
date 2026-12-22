@@ -32,10 +32,7 @@ and recovering accuracy with data augmentation.
 
 Fine-tuning T5-small to translate English flight questions into SQL, evaluated by executing the
 generated queries on a database.
-- **I implemented:** the data processing and tokenization, generation-based evaluation and test
-  inference, and model initialization and checkpointing. I also found and fixed two silent tokenization
-  bugs (T5 cannot produce `<`; default decoding changed SQL spacing), verified the fixes with a
-  round-trip test, and ran ablations and an error analysis.
+- **I implemented:** the data processing (decoder inputs, padding, a placeholder for <), the evaluation and inference loops, and model checkpointing.
 - **Results:** Record F1 of 81.9 on dev and 76.4 on test.
 
 Each project folder has its own README with the method, results and instructions to run it.
