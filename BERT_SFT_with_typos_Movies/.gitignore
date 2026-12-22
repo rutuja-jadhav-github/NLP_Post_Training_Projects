@@ -1,0 +1,11 @@
+# trained models (about 430 MB each, too large for GitHub)
+out/
+out_augmented/
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# run logs
+*.log
